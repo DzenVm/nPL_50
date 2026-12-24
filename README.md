@@ -13,7 +13,7 @@ npm run dev
 
 ## Wdrożenie
 
-Repozytorium jest przygotowane do wdrożenia przez integrację Git z Vercel. Nazwa projektu: `n-pl-50`. Framework: Next.js (wymuszony również w `vercel.json`). Polecenie budowania: `npm run build`. Domena kanoniczna w metadanych i mapie witryny: `https://vuznexalqi.online`.
+Repozytorium jest przygotowane do wdrożenia przez integrację Git z Vercel. Nazwa projektu: `n-pl-50`. Framework: Next.js (wymuszony również w `vercel.json`). Polecenie budowania: `npm run build`. Domena kanoniczna w metadanych i mapie witryny: `https://navzuxqeri.autos`.
 
 Po podłączeniu domeny w panelu Vercel należy ustawić jej rekordy DNS zgodnie z wartościami pokazanymi przez Vercel. Sama konfiguracja aplikacji nie zmienia DNS.
 

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Header, Footer } from "@/components/SiteChrome";
 import "./globals.css";
 
-const siteUrl = "https://vuznexalqi.online";
+const siteUrl = "https://navzuxqeri.autos";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
